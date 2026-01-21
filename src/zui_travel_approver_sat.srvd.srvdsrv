@@ -1,0 +1,5 @@
+@EndUserText.label: 'Approver Application'
+define service ZUI_TRAVEL_APPROVER_SAT {
+  expose ZC_TRAVEL_APPROVER_SAT;
+  expose ZC_BOOKING_APPROVER_SAT;
+}

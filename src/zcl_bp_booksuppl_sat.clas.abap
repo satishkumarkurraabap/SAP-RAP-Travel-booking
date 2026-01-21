@@ -1,0 +1,5 @@
+CLASS zcl_bp_booksuppl_sat DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zi_travel_sat.
+ENDCLASS.
+
+CLASS zcl_bp_booksuppl_sat IMPLEMENTATION.
+ENDCLASS.
